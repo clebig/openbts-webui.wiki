@@ -4,15 +4,15 @@ Install Python 2.7
 
 `sudo apt-get install python`
 
-Install Django:
+Install python-pip
 
-`svn co http://code.djangoproject.com/svn/django/trunk/`
+`sudo apt-get install python-pip`
 
-`cd trunk`
+Install Django 1.5:
 
-`sudo python setup.py install`
+`pip install Django==1.5`
 
-Copy WebUI sources to some folder:
+Get openbts-webui sources.
 
 `git clone https://github.com/datsideofthemoon/openbts-webui/`
 
@@ -38,12 +38,12 @@ You also need to chroot OpenBTS folder and OpenBTS.db file for Django access.
 
 Change MEDIA_ROOT to folder media (inside openbts-webui/webgui) containing the application:
 
-> MEDIA_ROOT = '/home/user/openbts-webui/webgui/media'
+> MEDIA_ROOT = '/YOUR_DL_DIR/openbts-webui/webgui/media'
 
 Change TEMPLATE_DIRS to folder html (inside openbts-webui/webgui) containing html templates:
 
 > TEMPLATE_DIRS = (
->   "/home/user/openbts-webui/webgui/html", )
+>   "/YOUR_DL_DIR/openbts-webui/webgui/html", )
 
 Now its ready for the run.
 
@@ -51,7 +51,7 @@ Now its ready for the run.
 
 You need to start developer server to serve django pages:
 
-`cd home/user/openbts-webui`
+`cd /YOUR_DL_DIR/openbts-webui`
 
 `sudo python manage.py runserver`
 
